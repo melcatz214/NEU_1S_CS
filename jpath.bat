@@ -1,0 +1,1 @@
+path=C:\LJC\jdk-15.0.2\lib;C:\LJC\jdk-15.0.2\bin;
