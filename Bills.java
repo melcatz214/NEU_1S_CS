@@ -18,7 +18,7 @@ class Bills {
         System.out.println("Total Payment: " + totalPayment);
     }
 }
-public class Main {
+public class Bills {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.print("Enter item: ");
