@@ -14,11 +14,11 @@ int logStat= verifyAcct(uname,pword);
 		System.out.println("Please select: [1]-Order, [2]-Billing, [3]-Payment");
 			int iSel=scn.nextInt();
 			if (iSel==1)
-				OrderTake();
+				//OrderTake();
 			else if(iSel==2)
-				BillPrep();
+				//BillPrep();
 			else if(iSel==3)
-				PayOrdr();
+				//PayOrdr();
 			else
 				System.out.println("Wrong selection, Exit!");}
 	else
