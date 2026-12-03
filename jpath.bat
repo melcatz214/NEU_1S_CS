@@ -1,1 +1,1 @@
-path=C:\LJC\jdk-15.0.2\lib;C:\LJC\jdk-15.0.2\bin;
+path=D:\NEU\javaprog\jdk-15.0.2\lib;D:\NEU\javaprog\jdk-15.0.2\bin;
